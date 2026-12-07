@@ -1,0 +1,13 @@
+{
+    "books": [
+        {
+            "book_id": 1,
+            "title": "Война и Мир",
+            "author": "Лев Толстой",
+            "year": 1875,
+            "is_available": true
+        }
+    ],
+    "readers": [],
+    "borrow_records": {}
+}
